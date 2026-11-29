@@ -40,3 +40,7 @@ public class Enquanto2 {
 		entrada.close();
 	}
 }
+
+/* O algoritmo irá pedir a quantidade de setores para definir o consumo de água em litros de cada setor, da quantidade 
+de pessoas que consome água neles, e fazer uma média para mostrar se é um consumo adequado ou consumo elevado.*/
+
