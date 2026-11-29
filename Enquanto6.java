@@ -29,4 +29,7 @@ public class Enquanto6 {
 		System.out.println("Registro de empréstimos finalizado com sucesso!");
 		System.out.println("Total de exemplares restantes: " + quantExemplares);
 	}
-}		
+}
+/*O algoritmo pede o nome do livro e quantos exemplares e empréstimos quer registrar, assim enquanto a quantidade de empréstimos não for alcançada vai pedir quantos exemplares deseja mostrando: 
+O nome do livro que quer emprestado e a quantidade de exemplares restante, caso ultrapasse a quantidade de exemplares irá mostrar "Falta de exemplares" ou "Não é possível realizar o empréstimo!".
+E só finalizará se o registro de empréstimos for finalizado com sucesso.*/
