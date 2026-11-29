@@ -1,4 +1,4 @@
-import java.util.Scanner;
+ import java.util.Scanner;
 public class Enquanto4 {
 	public static void main(String[] args) {
 		Scanner entrada = new Scanner(System.in);
@@ -33,3 +33,6 @@ public class Enquanto4 {
 		System.out.print("Programa encerrado com sucesso!");
 	}
 }
+
+/*O código pede para o usuário o nome do aluno, sua disciplina, e as 4 notas que tirou nela fazendo uma média, assim mostrando o resumo de suas informações
+e se o aluno está aprovado ou reprovado dessa disciplina. Além de poder cadastrar outro aluno ao digitar 'S' ou não se digitar 'N'*/
