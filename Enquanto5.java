@@ -29,3 +29,5 @@ public class Enquanto5 {
 		System.out.print("Registro de vendas realizado com sucesso!");
 	}
 }		
+/*O algoritmo lerá o nome de um produto e sua quantidade em estoque e vendas que deseja registrar, vai pedir a quantidade de vendidos e se quantidade de estoque for maior 
+que vendidos mostrará o resumo das operações, se não aparecerá: "Falta de estoque!" ou se a quantidade de vendas chegou em 0: "Não é possível realizar a venda! Realizando com êxito.*/
