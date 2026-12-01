@@ -59,8 +59,6 @@ public class Vetor4 {
 	}
 }
 
-/* O código irá ler a quantidade de funcionários, para cada um deles 
-o algoritmo vai pedir a quantidade de vendas deles, para cada venda 
-ele vai pedir quanto custou, no final o algoritmo irá exibir as vendas
- cadastradas com o nome, quantidade de vendas, total vendido pela empresa,
- Funcionários com maior ou igual a 1000 reais ou menor que 1000 reais.*/
+/* O código irá ler a quantidade de funcionários, para cada um deles o algoritmo vai pedir a quantidade de vendas deles, para cada venda 
+ele vai pedir quanto custou, no final o algoritmo irá exibir as vendas cadastradas com o nome, quantidade de vendas,
+total vendido pela empresa, Funcionários com maior ou igual a 1000 reais ou menor que 1000 reais.*/
