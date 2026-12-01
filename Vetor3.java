@@ -59,4 +59,6 @@ public class Vetor3 {
 	}
 }
 
-// Bem este código irá ler quantos alunos tem, e a quantidade de disciplinas, para cada disciplina o algoritmo vai pedir qual o nome e as notas de cada aluno, no final o código irá exibir um relatório com o nome de cada aluno, a quantidade de disciplina, a média individual, a média GERAL e quantidade de Alunos com media menor, igual ou superior a 6,0
+/* Bem este código irá ler quantos alunos tem, e a quantidade de disciplinas, para cada disciplina o algoritmo vai pedir qual o nome
+e as notas de cada aluno, no final o código irá exibir um relatório com o nome de cada aluno, a quantidade de disciplina, 
+a média individual, a média GERAL e quantidade de Alunos com media menor, igual ou superior a 6,0 */
