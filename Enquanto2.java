@@ -14,7 +14,7 @@ public class Enquanto2 {
 		contador = 0;
 
 		while (contador < quantSetores) {
-			entrada.nextLine(); // Limpa o "Enter" deixado pelo nextDouble()
+			entrada.nextLine();
 			System.out.print("Digite o nome do setor: ");
 			nomeSetor = entrada.nextLine();
 			System.out.print("Informe a quantidade de pessoas: ");
@@ -34,7 +34,7 @@ public class Enquanto2 {
 				System.out.println("Atenção: consumo elevado");
 			}
 
-			contador = contador + 1; // Incrementa o contador para o loop encerrar
+			contador = contador + 1;
 		}
 
 		entrada.close();
