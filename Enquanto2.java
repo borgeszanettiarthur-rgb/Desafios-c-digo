@@ -14,7 +14,7 @@ public class Enquanto2 {
 		contador = 0;
 
 		while (contador < quantSetores) {
-			entrada.nextLine(); // Limpa o "Enter" deixado pelo nextInt() ou nextDouble()
+			entrada.nextLine(); // Limpa o "Enter" deixado pelo nextDouble()
 			System.out.print("Digite o nome do setor: ");
 			nomeSetor = entrada.nextLine();
 			System.out.print("Informe a quantidade de pessoas: ");
